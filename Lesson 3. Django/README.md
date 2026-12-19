@@ -65,3 +65,16 @@ pip install -r requirements.txt
 cd atb
 py manage.py runserver
 ```
+
+# Працюємо з БД Postgres - .env має бути активований
+```
+pip install psycopg2-binary
+```
+
+## Working users Custom Django
+```
+py manage.py startapp users
+pip install Pillow 
+py manage.py makemigrations users
+py manage.py migrate
+```
