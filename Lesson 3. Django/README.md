@@ -47,3 +47,9 @@ python manage.py runserver
 py manage.py runserver
 ```
 
+# Як очисти кеш гіта
+```
+git rm -r --cached .
+git add .
+git commit -m ".gitignore is now working"
+```
