@@ -53,3 +53,15 @@ git rm -r --cached .
 git add .
 git commit -m ".gitignore is now working"
 ```
+
+# Як клонувати з git
+```
+git clone https://github.com/novakvova/PythonWebSPR521.git
+cd Lesson 3. Django
+python -m venv .env
+.env\Scripts\activate
+python.exe -m pip install --upgrade pip
+pip install -r requirements.txt
+cd atb
+py manage.py runserver
+```
